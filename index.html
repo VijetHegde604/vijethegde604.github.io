@@ -72,15 +72,15 @@
     <section class="section shell" id="work">
       <div class="section-heading">
         <div><div class="section-kicker">01 / SELECTED WORK</div><h2>Projects with a purpose.</h2></div>
-        <p>A selection of tools and systems I've built while learning by doing.</p>
+        <p>Backend services and infrastructure tools built with Go, Python, and Linux.</p>
       </div>
 
       <div class="project-grid">
         <article class="project-card project-featured">
           <div class="project-meta"><span>GO · CONCURRENCY · HTTP</span><span class="project-number">01</span></div>
-          <div class="project-art art-throttle"><div class="rate-window"><span>REQUESTS / WINDOW</span><strong>100</strong><div class="rate-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>FIXED WINDOW · IN-MEMORY</small></div></div>
+          <div class="project-art art-throttle"><div class="rate-window"><span>RATE LIMITING</span><strong>FIXED</strong><div class="rate-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CONCURRENT · PER CLIENT</small></div></div>
           <h3>Throttle</h3>
-          <p>A concurrent, in-memory fixed-window rate limiter for Go HTTP services, with per-client counters, middleware, 429 responses, tests, and graceful shutdown.</p>
+          <p>A concurrent Go fixed-window rate limiter with HTTP middleware, per-client request tracking, concurrency tests, and graceful shutdown.</p>
           <div class="tag-row"><span>Go</span><span>net/http</span><span>sync</span><span>Testing</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/throttle" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
@@ -96,10 +96,10 @@
 
         <article class="project-card">
           <div class="project-meta"><span>PYTHON · MONITORING · API</span><span class="project-number">03</span></div>
-          <div class="project-art art-monitor"><div class="monitor-screen"><div class="monitor-header"><span>HOST / LIVE SNAPSHOT</span><span class="monitor-live">● LIVE</span></div><div class="metric-grid"><div><small>CPU</small><strong>12.5<span>%</span></strong><div class="metric-track"><i style="width:42%"></i></div></div><div><small>MEMORY</small><strong>43.2<span>%</span></strong><div class="metric-track"><i style="width:64%"></i></div></div><div><small>DISK</small><strong>58.7<span>%</span></strong><div class="metric-track"><i style="width:78%"></i></div></div></div><div class="monitor-endpoint">GET <b>/info</b> <span>200 OK</span></div></div></div>
+          <div class="project-art art-monitor"><div class="monitor-screen"><div class="monitor-header"><span>SYSTEM METRICS</span><span class="monitor-live">JSON API</span></div><div class="metric-grid"><div><small>CPU</small><div class="metric-track"><i style="width:42%"></i></div></div><div><small>MEMORY</small><div class="metric-track"><i style="width:64%"></i></div></div><div><small>DISK</small><div class="metric-track"><i style="width:78%"></i></div></div></div><div class="monitor-endpoint">HTTP <b>METRICS</b></div></div></div>
           <h3>System Monitor API</h3>
-          <p>A lightweight Python service that samples host metrics and exposes CPU, memory, disk, temperature, uptime, and network throughput as JSON.</p>
-          <div class="tag-row"><span>Python</span><span>psutil</span><span>HTTP</span><span>Nix</span></div>
+          <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
+          <div class="tag-row"><span>Python</span><span>JSON</span><span>HTTP</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/system-monitor-api" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
@@ -108,7 +108,7 @@
           <div class="project-art art-nix"><div class="nix-mark">N<span>✳</span></div><div class="nix-caption">DECLARE → REBUILD → REPEAT</div><div class="nix-files"><span>flake.nix</span><span>home-manager</span><span>nixosConfigurations</span></div></div>
           <h3>NixOS Configuration</h3>
           <p>A flake-based NixOS and Home Manager setup for a personal workstation and home server, keeping system configuration reproducible and version-controlled.</p>
-          <div class="tag-row"><span>NixOS</span><span>Home Manager</span><span>Docker</span><span>Linux</span></div>
+          <div class="tag-row"><span>NixOS</span><span>Home Manager</span><span>Nix flakes</span><span>Linux</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/nixos-config" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
@@ -116,36 +116,36 @@
           <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">05</span></div>
           <div class="project-art art-forge"><div class="forge-node gh-node">GitHub</div><div class="forge-connector"><span></span><i>→</i><span></span></div><div class="forge-node fj-node">Forgejo</div><div class="forge-caption">DISCOVER · CHECK · MIRROR</div></div>
           <h3>Forgejo Mirror</h3>
-          <p>An idempotent Python job that discovers personal GitHub repositories and provisions missing Forgejo pull mirrors without overwriting existing repositories.</p>
-          <div class="tag-row"><span>Python</span><span>GitHub API</span><span>Forgejo</span><span>systemd</span></div>
+          <p>A Python automation tool that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
+          <div class="tag-row"><span>Python</span><span>GitHub API</span><span>Forgejo</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/forgejo-mirror" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta"><span>FASTAPI · COMPUTER VISION · MOBILE</span><span class="project-number">06</span></div>
+          <div class="project-meta"><span>EXPO · REACT NATIVE · MOBILE</span><span class="project-number">06</span></div>
           <div class="project-art art-geogenie"><div class="geo-card"><div class="geo-pin">⌖</div><div><b>Landmark identified</b><small>Image + location context</small></div><span class="geo-check">✓</span></div><div class="geo-grid"></div><div class="geo-coordinates">12.9716° N &nbsp; 77.5946° E</div></div>
           <h3>GeoGenie</h3>
-          <p>A landmark discovery app with an Expo mobile client and FastAPI backend, combining location metadata and visual similarity search with FAISS.</p>
-          <div class="tag-row"><span>FastAPI</span><span>FAISS</span><span>Expo</span><span>React Native</span></div>
-          <a class="project-link" href="https://github.com/VijetHegde604/GeoGenie" target="_blank" rel="noreferrer">Frontend repository <span>↗</span></a>
-          <a class="project-link secondary-project-link" href="https://github.com/VijetHegde604/GeoGenie-backend" target="_blank" rel="noreferrer">Backend repository <span>↗</span></a>
+          <p>A landmark recognition mobile application built with Expo and React Native.</p>
+          <div class="tag-row"><span>Expo</span><span>React Native</span></div>
+          <a class="project-link" href="https://github.com/VijetHegde604/GeoGenie" target="_blank" rel="noreferrer">View mobile app repository <span>↗</span></a>
         </article>
       </div>
 
-      <div class="more-work"><span>MORE SMALL TOOLS &amp; EXPERIMENTS</span><div><a href="https://github.com/VijetHegde604/linux-setup-scripts" target="_blank" rel="noreferrer">Linux setup scripts ↗</a><a href="https://github.com/VijetHegde604/flathub-tui" target="_blank" rel="noreferrer">Flathub TUI ↗</a></div></div>
+      <div class="more-work"><span>MORE PROJECTS</span><div><a href="https://github.com/VijetHegde604/linux-setup-scripts" target="_blank" rel="noreferrer">Linux Setup Scripts — workstation setup, desktop configuration, shell customization, and system utilities · Linux, Bash ↗</a><a href="https://github.com/VijetHegde604/GeoGenie-backend" target="_blank" rel="noreferrer">GeoGenie Backend — landmark recognition with image embeddings, FAISS search, and GPS metadata · FastAPI, FAISS ↗</a></div></div>
     </section>
 
     <section class="experience-band" id="experience">
       <div class="section shell experience-layout">
-        <div><div class="section-kicker">02 / EXPERIENCE</div><h2>Learning in real<br>engineering teams.</h2><p class="experience-intro">Professional experience alongside independent projects and hands-on infrastructure work.</p></div>
-        <div class="experience-entry"><div class="experience-date">ENGINEERING EXPERIENCE</div><div class="experience-title-row"><h3>Full Stack Engineering Intern</h3><span class="experience-status">INTERNSHIP</span></div><div class="experience-company">Dscape.AI</div><p>Worked as a full-stack engineering intern, gaining practical experience building and maintaining application features. My broader backend work includes Python APIs, Django REST Framework, and PostgreSQL.</p><div class="tag-row"><span>Python</span><span>Django REST Framework</span><span>PostgreSQL</span><span>Backend development</span></div></div>
+        <div><div class="section-kicker">02 / EXPERIENCE</div><h2>Engineering experience.</h2><p class="experience-intro">Internship experience alongside independent software and systems projects.</p></div>
+        <div class="experience-entry"><div class="experience-date">INTERNSHIP</div><div class="experience-title-row"><h3>Full Stack Engineering Intern</h3><span class="experience-status">INTERN</span></div><div class="experience-company">Dscape.AI</div></div>
       </div>
     </section>
 
     <section class="recognition-section">
       <div class="shell recognition-layout">
-        <div><div class="section-kicker">RECOGNITION</div><h2>Work beyond the code.</h2></div>
+        <div><div class="section-kicker">EDUCATION &amp; RECOGNITION</div><h2>Education and recognition.</h2></div>
         <div class="recognition-items">
+          <div class="recognition-item"><span>EDUCATION</span><strong>B.E. in Computer Science and Engineering</strong><small>AMC Engineering College</small></div>
           <div class="recognition-item"><span>DECEMBER 2025</span><strong>IEEE publication</strong></div>
           <div class="recognition-item"><span>2025</span><strong>Intellecthon — Best Innovative Idea</strong></div>
         </div>
@@ -161,7 +161,7 @@
         <div class="toolkit-card"><div class="toolkit-icon">{ }</div><h3>Languages &amp; backend</h3><p>Go · Python · FastAPI · Django REST Framework · PostgreSQL · SQLite</p></div>
         <div class="toolkit-card"><div class="toolkit-icon">⌘</div><h3>Systems &amp; Linux</h3><p>Linux · NixOS · Nix flakes · systemd · Bash · Git</p></div>
         <div class="toolkit-card"><div class="toolkit-icon">▤</div><h3>Infrastructure</h3><p>Docker · Docker Compose · Tailscale · self-hosted services · Forgejo</p></div>
-        <div class="toolkit-card"><div class="toolkit-icon">⌁</div><h3>Currently exploring</h3><p>HTTP server internals · concurrency in Go · job scheduling · distributed systems fundamentals</p></div>
+        <div class="toolkit-card"><div class="toolkit-icon">⌁</div><h3>Currently exploring</h3><p>HTTP server internals · concurrency in Go · job scheduling · Linux automation</p></div>
       </div>
     </section>
 
@@ -179,7 +179,7 @@
         <p>Interested in backend engineering, infrastructure, or a practical engineering problem? I'd be glad to connect.</p>
         <div class="contact-actions">
           <a class="button button-primary" href="https://github.com/VijetHegde604" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet" href="https://www.linkedin.com/" id="linkedin-link" target="_blank" rel="noreferrer" hidden>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/vijet-hegde/" id="linkedin-link" target="_blank" rel="noreferrer" hidden>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">VH</span><span>vijet<span class="brand-dot">.</span></span></a><span>Designed &amp; built with HTML, CSS, and JavaScript.</span><a href="#top">Back to top ↑</a><span class="footer-year">© <span id="year">2026</span> Vijet Hegde</span></footer>

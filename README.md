@@ -14,16 +14,15 @@ Open <http://localhost:8000>.
 
 ## Publish with GitHub Pages
 
-1. Create a **public** GitHub repository named exactly `vijethegde604.github.io`.
-2. Copy the contents of this `portfolio/` directory into the repository root. `index.html` must be at the root.
-3. Push the files to the `main` branch.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-6. After GitHub Pages finishes deploying, the site will be available at `https://vijethegde604.github.io`.
+This repository is named `vijethegde604.github.io`, so publish the repository root directly:
+
+1. Push the files to the `main` branch.
+2. In **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
+3. Save and wait for GitHub Pages to finish deploying. The site will be available at `https://vijethegde604.github.io`.
 
 ## Personalise before publishing
 
-Open `assets/js/main.js` and update:
+Open `assets/js/main.js` to update the email or LinkedIn profile if either changes:
 
 ```js
 const profile = {
@@ -34,7 +33,7 @@ const profile = {
 
 The LinkedIn and email links appear only when you provide values. Do not publish a private email address unless you want it public.
 
-Review the Dscape.AI experience wording and add exact dates or details only if they match your records. The project descriptions are based on the current README files in the linked repositories.
+The internship is listed without dates or responsibilities. Add those only if you want them shown and can verify the details. The IEEE publication title and link are intentionally marked as placeholders in the profile README.
 
 ## Files
 
