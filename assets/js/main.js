@@ -37,14 +37,52 @@ if (scrollProgress) {
 }
 
 const revealTargets = document.querySelectorAll(
-  ".section-heading, .project-card, .publication-card, .experience-entry, .recognition-item, .toolkit-card, .about-copy, .contact-panel"
+  ".section-heading, .project-card, .publication-card, .experience-entry, .recognition-item, .toolkit-row, .about-copy, .contact-panel, .footer"
 );
 
 const canTiltCards = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (canTiltCards && !prefersReducedMotion) {
+  const heroScene = document.querySelector(".hero-illustration");
+  if (heroScene) {
+    heroScene.addEventListener("pointermove", (event) => {
+      const bounds = heroScene.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width;
+      const y = (event.clientY - bounds.top) / bounds.height;
+      heroScene.style.setProperty("--hero-tilt-x", `${(0.5 - y) * 4}deg`);
+      heroScene.style.setProperty("--hero-tilt-y", `${(x - 0.5) * 5}deg`);
+    });
+    heroScene.addEventListener("pointerleave", () => {
+      heroScene.style.removeProperty("--hero-tilt-x");
+      heroScene.style.removeProperty("--hero-tilt-y");
+    });
+  }
+
   document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("pointerenter", () => {
+      const rateMotions = [...card.querySelectorAll(".rate-motion")];
+      const nixMotions = [...card.querySelectorAll(".nix-motion")];
+      const otherMotions = [...card.querySelectorAll(".packet-motion")];
+      if (rateMotions.length) {
+        rateMotions.forEach((motion, index) => {
+          window.setTimeout(() => {
+            if (card.matches(":hover") && typeof motion.beginElement === "function") motion.beginElement();
+          }, index * 220);
+        });
+      } else if (nixMotions.length) {
+        nixMotions.forEach((motion, index) => {
+          window.setTimeout(() => {
+            if (card.matches(":hover") && typeof motion.beginElement === "function") motion.beginElement();
+          }, index * 360);
+        });
+      } else {
+        otherMotions.forEach((motion) => {
+          if (typeof motion.beginElement === "function") motion.beginElement();
+        });
+      }
+    });
+
     card.addEventListener("pointermove", (event) => {
       const bounds = card.getBoundingClientRect();
       const x = (event.clientX - bounds.left) / bounds.width;

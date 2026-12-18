@@ -51,6 +51,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
           <a class="button button-quiet" href="mailto:vijethegde604@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="assets/Vijet-Hegde-Resume.pdf" target="_blank" rel="noreferrer">View résumé <span aria-hidden="true">↗</span></a>
         </div>
         <a class="hero-footnote" href="mailto:vijethegde604@gmail.com"><span class="tiny-line"></span> Open to engineering opportunities · Get in touch</a>
       </div>
@@ -86,7 +87,17 @@
       <div class="project-grid">
         <article class="project-card">
           <div class="project-meta"><span>GO · CONCURRENCY · HTTP</span><span class="project-number">01</span></div>
-          <div class="project-art art-throttle" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><path class="diagram-line" d="M26 36h76l34 34h84m-194 0h110m-110 34h76l34-34m84 0h92"/><path class="diagram-line" d="M218 42v56"/><circle class="diagram-node" cx="26" cy="36" r="5"/><circle class="diagram-node" cx="26" cy="70" r="5"/><circle class="diagram-node" cx="26" cy="104" r="5"/><circle class="diagram-dot" cx="218" cy="70" r="8"/><circle class="diagram-node" cx="334" cy="70" r="5"/><path class="diagram-accent" d="M260 70h56"/></svg></div>
+          <div class="project-art art-throttle" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="diagram-line" d="M26 38h60l40 32h19M26 70h119M26 102h60l40-32h19M195 70h139"/>
+            <circle class="diagram-node" cx="26" cy="38" r="5"/><circle class="diagram-node" cx="26" cy="70" r="5"/><circle class="diagram-node" cx="26" cy="102" r="5"/>
+            <rect class="limiter-shell" x="145" y="48" width="50" height="44" rx="12"/>
+            <path class="limiter-bars" d="M160 59v22m20-22v22"/><circle class="limiter-token" cx="170" cy="70" r="3.5"/>
+            <path class="diagram-accent" d="M260 70h56"/><circle class="diagram-node" cx="334" cy="70" r="5"/>
+            <path class="rate-rejected-path" d="M170 92v19h27"/><circle class="rate-rejected" cx="202" cy="111" r="4"/><path class="rate-rejected-x" d="m200 109 4 4m0-4-4 4"/>
+            <g class="rate-packet"><circle cx="26" cy="38" r="4"><animateMotion class="rate-motion" path="M0 0 H60 L100 32 H119 H169 H308" dur=".95s" begin="indefinite" fill="remove"/></circle></g>
+            <g class="rate-packet"><circle cx="26" cy="70" r="4"><animateMotion class="rate-motion" path="M0 0 H119 H169 H308" dur=".95s" begin="indefinite" fill="remove"/></circle></g>
+            <g class="rate-packet"><circle cx="26" cy="102" r="4"><animateMotion class="rate-motion" path="M0 0 H60 L100 -32 H119 H169 H308" dur=".95s" begin="indefinite" fill="remove"/></circle></g>
+          </svg></div>
           <h3>Throttle</h3>
           <p><strong>Need:</strong> limit request bursts per client. <strong>Built:</strong> a concurrent fixed-window limiter with HTTP middleware. <strong>Result:</strong> per-client limits, concurrency tests, and graceful shutdown.</p>
           <div class="tag-row"><span>Go</span><span>net/http</span><span>sync</span><span>Testing</span></div>
@@ -95,7 +106,14 @@
 
         <article class="project-card">
           <div class="project-meta"><span>GO · CLI · SQLITE</span><span class="project-number">02</span></div>
-          <div class="project-art art-pulse" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><path class="diagram-line" d="M25 71h58l14-27 24 56 19-42 15 13h62m0 0 17-31 23 61 20-30h58"/><circle class="diagram-node" cx="83" cy="71" r="5"/><circle class="diagram-dot" cx="217" cy="71" r="7"/><circle class="diagram-node" cx="335" cy="71" r="5"/><path class="diagram-accent" d="M143 71h74"/></svg></div>
+          <div class="project-art art-pulse" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="diagram-line" d="M59 57h242"/>
+            <circle class="pulse-stage stage-pending" cx="60" cy="57" r="17"/><circle class="stage-center" cx="60" cy="57" r="3"/>
+            <circle class="pulse-stage stage-running" cx="180" cy="57" r="17"/><circle class="stage-running-dot" cx="180" cy="57" r="4"/>
+            <circle class="pulse-stage stage-complete" cx="300" cy="57" r="17"/><path class="stage-check" d="m292 57 5 5 11-12"/>
+            <text class="stage-label" x="60" y="101" text-anchor="middle">PENDING</text><text class="stage-label" x="180" y="101" text-anchor="middle">RUNNING</text><text class="stage-label" x="300" y="101" text-anchor="middle">COMPLETED</text>
+            <g class="pulse-packet"><circle cx="60" cy="57" r="4"><animateMotion class="packet-motion" path="M0 0H240" dur="1.35s" begin="indefinite" fill="remove"/></circle></g>
+          </svg></div>
           <h3>Pulse</h3>
           <p><strong>Need:</strong> keep track of command-line jobs. <strong>Built:</strong> a Go runner with SQLite storage and streamed output. <strong>Result:</strong> jobs move through recorded lifecycle states.</p>
           <div class="tag-row"><span>Go</span><span>SQLite</span><span>CLI</span><span>os/exec</span></div>
@@ -104,7 +122,7 @@
 
         <article class="project-card">
           <div class="project-meta"><span>NIX · LINUX · AUTOMATION</span><span class="project-number">03</span></div>
-          <div class="project-art art-nix" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><rect class="diagram-node" x="67" y="25" width="226" height="28" rx="14"/><rect class="diagram-node" x="85" y="56" width="190" height="28" rx="14"/><rect class="diagram-core" x="105" y="87" width="150" height="28" rx="14"/><path class="diagram-line" d="M180 53v3m0 28v3"/><circle class="diagram-dot" cx="180" cy="101" r="5"/></svg></div>
+          <div class="project-art art-nix" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><image class="nixos-mark" href="assets/nixos-logomark.svg" x="37" y="26" width="76" height="88"/><path class="diagram-line" d="M122 70h48"/><path class="diagram-accent" d="m160 64 8 6-8 6"/><g class="system-target" transform="translate(185 48)"><rect class="host-shell" width="38" height="44" rx="8"/><path class="host-detail" d="M9 12h20m-20 8h20m-20 8h14"/><circle class="host-light" cx="28" cy="36" r="2"/></g><path class="repro-equals" d="M239 64h15m-15 11h15"/><g class="system-target" transform="translate(272 48)"><rect class="host-shell" width="38" height="44" rx="8"/><path class="host-detail" d="M9 12h20m-20 8h20m-20 8h14"/><circle class="host-light" cx="28" cy="36" r="2"/></g><circle class="nix-build-packet" cx="122" cy="70" r="3.5"><animateMotion class="nix-motion" path="M0 0H82" dur=".6s" begin="indefinite" fill="remove"/></circle><circle class="nix-build-packet" cx="122" cy="70" r="3.5"><animateMotion class="nix-motion" path="M0 0H170" dur=".85s" begin="indefinite" fill="remove"/></circle></svg></div>
           <h3>NixOS Configuration</h3>
           <p><strong>Need:</strong> keep workstation and server setup consistent. <strong>Built:</strong> a flake-based NixOS configuration with Home Manager. <strong>Result:</strong> system setup stays version-controlled and reproducible.</p>
           <div class="tag-row"><span>NixOS</span><span>Home Manager</span><span>Nix flakes</span><span>Linux</span></div>
@@ -113,7 +131,13 @@
 
         <article class="project-card">
           <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">04</span></div>
-          <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><rect class="diagram-node" x="42" y="39" width="86" height="62" rx="8"/><rect class="diagram-node" x="232" y="39" width="86" height="62" rx="8"/><path class="diagram-line" d="M128 70h104"/><path class="diagram-accent" d="m211 58 14 12-14 12"/><circle class="diagram-dot" cx="85" cy="58" r="5"/><circle class="diagram-dot" cx="275" cy="58" r="5"/><path class="diagram-fine" d="M61 82h48m-6 10h-36m152-10h48m-6 10h-36"/></svg></div>
+          <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text class="forge-label" x="79" y="25" text-anchor="middle">SOURCE REPO</text><text class="forge-label" x="281" y="25" text-anchor="middle">PULL MIRROR</text>
+            <path class="diagram-line" d="M49 67h58m0 0h45m57 0h44m0 0h58"/><path class="diagram-accent" d="m243 59 9 8-9 8"/>
+            <g class="forge-repo" transform="translate(79 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
+            <g class="forge-repo" transform="translate(281 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
+            <circle class="mirror-packet" cx="143" cy="67" r="4"/>
+          </svg></div>
           <h3>Forgejo Mirror</h3>
           <p><strong>Need:</strong> mirror GitHub projects to a self-hosted Git service. <strong>Built:</strong> Python automation to find repositories and configure Forgejo pull mirrors. <strong>Result:</strong> repository mirroring is repeatable.</p>
           <div class="tag-row"><span>Python</span><span>GitHub API</span><span>Forgejo</span></div>
@@ -170,11 +194,11 @@
         <div><div class="section-kicker">05 / TOOLKIT</div><h2>Tools I work with.</h2></div>
         <p>A practical toolkit across application development, Linux systems, and infrastructure.</p>
       </div>
-      <div class="toolkit-grid">
-        <div class="toolkit-card"><div class="toolkit-icon">{ }</div><h3>Languages &amp; backend</h3><p>Go · Python · FastAPI · Django REST Framework · PostgreSQL · SQLite</p></div>
-        <div class="toolkit-card"><div class="toolkit-icon">⌘</div><h3>Systems &amp; Linux</h3><p>Linux · NixOS · Nix flakes · systemd · Bash · Git</p></div>
-        <div class="toolkit-card"><div class="toolkit-icon">▤</div><h3>Infrastructure</h3><p>Docker · Docker Compose · Tailscale · self-hosted services · Forgejo</p></div>
-        <div class="toolkit-card"><div class="toolkit-icon">⌁</div><h3>Currently exploring</h3><p>HTTP server internals · concurrency in Go · job scheduling · Linux automation</p></div>
+      <div class="toolkit-map">
+        <article class="toolkit-row"><span class="toolkit-index">01</span><h3>Languages &amp; backend</h3><p>Go <i>·</i> Python <i>·</i> FastAPI <i>·</i> Django REST Framework <i>·</i> PostgreSQL <i>·</i> SQLite</p></article>
+        <article class="toolkit-row"><span class="toolkit-index">02</span><h3>Systems &amp; Linux</h3><p>Linux <i>·</i> NixOS <i>·</i> Nix flakes <i>·</i> systemd <i>·</i> Bash <i>·</i> Git</p></article>
+        <article class="toolkit-row"><span class="toolkit-index">03</span><h3>Infrastructure</h3><p>Docker <i>·</i> Docker Compose <i>·</i> Tailscale <i>·</i> self-hosted services <i>·</i> Forgejo</p></article>
+        <article class="toolkit-row"><span class="toolkit-index">04</span><h3>Currently exploring</h3><p>HTTP server internals <i>·</i> concurrency in Go <i>·</i> job scheduling <i>·</i> Linux automation</p></article>
       </div>
     </section>
 
@@ -194,9 +218,20 @@
           <a class="button button-primary" href="mailto:vijethegde604@gmail.com">Email me <span aria-hidden="true">↗</span></a>
           <a class="button button-quiet" href="https://www.linkedin.com/in/vijet-hegde/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           <a class="button button-quiet" href="https://github.com/VijetHegde604" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="assets/Vijet-Hegde-Resume.pdf" target="_blank" rel="noreferrer">View résumé <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">VH</span><span>vijet<span class="brand-dot">.</span></span></a><span>Designed &amp; built with HTML, CSS, and JavaScript.</span><a href="#top">Back to top ↑</a><span class="footer-year">© <span id="year">2026</span> Vijet Hegde</span></footer>
+      <footer class="footer" aria-label="Site footer">
+        <div class="footer-main">
+          <div class="footer-identity">
+            <a class="footer-wordmark" href="#top">vijet<span>.</span></a>
+            <span>Backend systems · Linux</span>
+          </div>
+          <a class="footer-contact" href="mailto:vijethegde604@gmail.com"><span><i></i> OPEN TO ENGINEERING OPPORTUNITIES</span><strong>Start a conversation <b aria-hidden="true">↗</b></strong></a>
+          <a class="back-to-top" href="#top"><span>Back to top</span><svg viewBox="0 0 48 64" aria-hidden="true"><path class="footer-route" d="M24 58V13m0 0L11 26m13-13 13 13"/><circle cx="24" cy="47" r="3"/><circle cx="24" cy="33" r="2"/></svg></a>
+        </div>
+        <div class="footer-bottom"><span>© <span id="year">2026</span> Vijet Hegde</span></div>
+      </footer>
     </section>
   </main>
 </body>
