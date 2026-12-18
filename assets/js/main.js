@@ -43,6 +43,27 @@ const revealTargets = document.querySelectorAll(
 const canTiltCards = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const playProjectArtwork = (card) => {
+  const groups = [
+    [...card.querySelectorAll(".rate-motion")],
+    [...card.querySelectorAll(".nix-motion")],
+    [...card.querySelectorAll(".packet-motion")]
+  ];
+  const motions = groups.find((group) => group.length) || [];
+  const delay = motions === groups[0] ? 220 : motions === groups[1] ? 360 : 0;
+  motions.forEach((motion, index) => {
+    window.setTimeout(() => {
+      if (typeof motion.beginElement === "function") motion.beginElement();
+    }, index * delay);
+  });
+};
+
+document.querySelectorAll(".project-card").forEach((card) => {
+  card.addEventListener("pointerenter", () => {
+    if (!prefersReducedMotion) playProjectArtwork(card);
+  });
+});
+
 if (canTiltCards && !prefersReducedMotion) {
   const heroScene = document.querySelector(".hero-illustration");
   if (heroScene) {
@@ -60,29 +81,6 @@ if (canTiltCards && !prefersReducedMotion) {
   }
 
   document.querySelectorAll(".project-card").forEach((card) => {
-    card.addEventListener("pointerenter", () => {
-      const rateMotions = [...card.querySelectorAll(".rate-motion")];
-      const nixMotions = [...card.querySelectorAll(".nix-motion")];
-      const otherMotions = [...card.querySelectorAll(".packet-motion")];
-      if (rateMotions.length) {
-        rateMotions.forEach((motion, index) => {
-          window.setTimeout(() => {
-            if (card.matches(":hover") && typeof motion.beginElement === "function") motion.beginElement();
-          }, index * 220);
-        });
-      } else if (nixMotions.length) {
-        nixMotions.forEach((motion, index) => {
-          window.setTimeout(() => {
-            if (card.matches(":hover") && typeof motion.beginElement === "function") motion.beginElement();
-          }, index * 360);
-        });
-      } else {
-        otherMotions.forEach((motion) => {
-          if (typeof motion.beginElement === "function") motion.beginElement();
-        });
-      }
-    });
-
     card.addEventListener("pointermove", (event) => {
       const bounds = card.getBoundingClientRect();
       const x = (event.clientX - bounds.left) / bounds.width;
@@ -107,6 +105,7 @@ if ("IntersectionObserver" in window && !prefersReducedMotion) {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add("is-visible");
+        if (entry.target.matches(".project-card")) playProjectArtwork(entry.target);
         observer.unobserve(entry.target);
       }
     });
