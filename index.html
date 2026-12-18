@@ -132,11 +132,13 @@
         <article class="project-card">
           <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">04</span></div>
           <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <text class="forge-label" x="79" y="25" text-anchor="middle">SOURCE REPO</text><text class="forge-label" x="281" y="25" text-anchor="middle">PULL MIRROR</text>
+            <text class="forge-label" x="79" y="25" text-anchor="middle">GITHUB · SOURCE</text><text class="forge-label" x="281" y="25" text-anchor="middle">FORGEJO · MIRROR</text>
             <path class="diagram-line" d="M49 67h58m0 0h45m57 0h44m0 0h58"/><path class="diagram-accent" d="m243 59 9 8-9 8"/>
             <g class="forge-repo" transform="translate(79 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
             <g class="forge-repo" transform="translate(281 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
-            <circle class="mirror-packet" cx="143" cy="67" r="4"><animateMotion class="packet-motion" path="M0 0H94" dur="1s" begin="indefinite" fill="remove"/></circle>
+            <circle class="mirror-arrival" cx="281" cy="67" r="26"/>
+            <circle class="mirror-packet" cx="107" cy="67" r="4"><animate attributeName="cx" values="107;107;257;257;107" keyTimes="0;.08;.68;.84;1" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.68;.84;1" dur="2.8s" repeatCount="indefinite"/></circle>
+            <text class="forge-direction" x="180" y="116" text-anchor="middle">ONE-WAY PULL MIRROR</text>
           </svg></div>
           <h3>Forgejo Mirror</h3>
           <p><strong>Need:</strong> mirror GitHub projects to a self-hosted Git service. <strong>Built:</strong> Python automation to find repositories and configure Forgejo pull mirrors. <strong>Result:</strong> repository mirroring is repeatable.</p>

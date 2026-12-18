@@ -681,13 +681,16 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .forge-repo { transform-box: fill-box; transform-origin: center; transition: translate .45s cubic-bezier(.2,.7,.1,1); }
 .project-card:hover .forge-repo:first-of-type, .project-card:hover .forge-repo:nth-of-type(2) { translate: 0 -2px; }
 .project-card:hover .repo-outline { fill: #272117; stroke: var(--accent-strong); }
-.mirror-packet { fill: var(--accent); opacity: .8; filter: drop-shadow(0 0 3px rgba(232,162,74,.45)); }
-.project-card:hover .mirror-packet, .project-card.is-visible .mirror-packet { opacity: 1; }
-.project-card.is-visible .repo-outline { fill: #272117; stroke: var(--accent-strong); }
+.mirror-packet { fill: var(--accent); filter: drop-shadow(0 0 4px rgba(232,162,74,.6)); }
+.mirror-arrival { fill: none; stroke: var(--accent); stroke-width: 1; opacity: 0; transform-box: fill-box; transform-origin: center; animation: mirror-arrival 2.8s ease-out infinite; }
+.forge-direction { fill: var(--dim); font: 7px var(--mono); letter-spacing: .16em; }
+.forge-repo:nth-of-type(2) .repo-outline { animation: mirror-received 2.8s ease-out infinite; }
 @keyframes build-flash { 0% { opacity: .4; } 45% { opacity: 1; } 100% { opacity: .75; } }
 @keyframes token-pulse { 50% { opacity: .45; transform: scale(.7); } }
 @keyframes nix-flake-turn { from { transform: rotate(0deg); } to { transform: rotate(60deg); } }
 @keyframes cube-drift { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(1.5deg); } }
+@keyframes mirror-arrival { 0%,58% { opacity: 0; transform: scale(.68); } 68% { opacity: .75; transform: scale(.88); } 82%,100% { opacity: 0; transform: scale(1.35); } }
+@keyframes mirror-received { 0%,64%,100% { fill: #1c1b18; stroke: #756956; } 70%,80% { fill: #272117; stroke: var(--accent); } }
 @media (prefers-reduced-motion: reduce) {
   .isometric-cube { animation: none; }
   .repo-cube { transition: none; }
@@ -697,6 +700,8 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
   .project-card:hover .limiter-token { animation: none; }
   .project-card:hover .stage-running-dot { animation: none; }
   .forge-repo, .repo-outline, .pulse-stage { transition: none; }
+  .mirror-packet { display: none; }
+  .mirror-arrival, .forge-repo:nth-of-type(2) .repo-outline { animation: none; }
   .system-target, .mirror-packet, .throttle-packet, .pulse-packet { translate: none !important; }
   .project-card:hover .project-art svg { transform: none; }
   .project-card { transform: none !important; transition: none; }
