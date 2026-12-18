@@ -681,9 +681,9 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .forge-repo { transform-box: fill-box; transform-origin: center; transition: translate .45s cubic-bezier(.2,.7,.1,1); }
 .project-card:hover .forge-repo:first-of-type, .project-card:hover .forge-repo:nth-of-type(2) { translate: 0 -2px; }
 .project-card:hover .repo-outline { fill: #272117; stroke: var(--accent-strong); }
-.mirror-packet { fill: var(--accent); opacity: .8; translate: 0 0; transition: translate .65s cubic-bezier(.2,.7,.1,1); }
-.project-card:hover .mirror-packet { translate: 94px 0; }
-.project-card.is-visible .mirror-packet { translate: 94px 0; }
+.mirror-packet { fill: var(--accent); opacity: .8; filter: drop-shadow(0 0 3px rgba(232,162,74,.45)); }
+.project-card:hover .mirror-packet, .project-card.is-visible .mirror-packet { opacity: 1; }
+.project-card.is-visible .repo-outline { fill: #272117; stroke: var(--accent-strong); }
 @keyframes build-flash { 0% { opacity: .4; } 45% { opacity: 1; } 100% { opacity: .75; } }
 @keyframes token-pulse { 50% { opacity: .45; transform: scale(.7); } }
 @keyframes nix-flake-turn { from { transform: rotate(0deg); } to { transform: rotate(60deg); } }
@@ -993,9 +993,9 @@ body {
   .toolkit-index { width: 32px; height: 32px; font-size: 9px; }
   .toolkit-row h3 { align-self: center; min-width: 0; font-size: 19px; }
   .toolkit-row p { grid-column: 2; min-width: 0; font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
-  .footer-main { grid-template-columns: minmax(0,1fr) 52px; gap: 20px 10px; padding-block: 7px 20px; }
-  .footer-contact { grid-column: 1; grid-row: 2; }
-  .back-to-top { grid-column: 2; grid-row: 1 / span 2; }
+  .footer-main { grid-template-columns: minmax(0,1fr); gap: 21px; padding-block: 7px 20px; }
+  .footer-identity, .footer-contact, .back-to-top { grid-column: 1; grid-row: auto; justify-self: start; }
+  .back-to-top { display: inline-flex; flex-direction: row-reverse; align-items: center; gap: 9px; }
 }
 @media (max-width: 680px) {
   .project-art, .project-grid .project-art { height: 128px; min-height: 128px; margin: 14px 0 18px; }
@@ -1004,7 +1004,7 @@ body {
   .footer-contact { min-width: 0; }
   .footer-contact > span { max-width: 100%; font-size: 8px; letter-spacing: .045em; line-height: 1.6; }
   .footer-contact strong { font-size: clamp(18px, 5.8vw, 21px); }
-  .back-to-top svg { width: 32px; height: 44px; }
+  .back-to-top svg { width: 25px; height: 34px; }
   .footer-bottom { margin-top: 15px; padding-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
