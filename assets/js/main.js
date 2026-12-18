@@ -1,8 +1,8 @@
 // Add your personal LinkedIn URL and public email here before publishing.
 // Leave a value empty to keep that contact option hidden.
 const profile = {
-  linkedinUrl: "",
-  email: ""
+  linkedinUrl: "https://www.linkedin.com/in/vijet-hegde/",
+  email: "vijethegde604@gmail.com"
 };
 
 const menuButton = document.querySelector(".menu-toggle");
