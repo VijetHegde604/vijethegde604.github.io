@@ -635,45 +635,36 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .project-card:hover .repo-cube:nth-child(2) { translate: 0 3px; rotate: 1.5deg; }
 .host-shell { fill: #1c1b18; stroke: #756956; stroke-width: 1.2; }
 .host-detail { stroke: #8d806b; stroke-width: 1.2; stroke-linecap: round; }
-.host-light { fill: #e8a24a; transition: opacity .25s ease; }
-.nixos-mark { transform-box: fill-box; transform-origin: center; transition: filter .3s ease; }
-.project-card:hover .nixos-mark { animation: nix-flake-turn .9s cubic-bezier(.2,.7,.1,1) both; filter: drop-shadow(0 0 5px rgba(109,155,188,.38)); }
+.host-light { fill: #e8a24a; animation: nix-arrival 2.8s ease-in-out infinite; }
+.system-target:nth-of-type(2) .host-light { animation-delay: 1.4s; }
+.nixos-mark { transform-box: fill-box; transform-origin: center; animation: nix-drift 12s ease-in-out infinite; }
 .nix-build-packet { fill: #e8a24a; filter: drop-shadow(0 0 3px rgba(232,162,74,.55)); }
 .repro-equals { stroke: #b38b56; stroke-width: 1.5; stroke-linecap: round; }
 .system-target { transform-box: fill-box; transform-origin: center; transition: translate .45s cubic-bezier(.2,.7,.1,1); }
 .project-card:hover .system-target:first-of-type { translate: 0 -2px; }
 .project-card:hover .system-target:nth-of-type(2) { translate: 0 -2px; }
-.project-card:hover .system-target:first-of-type .host-light { animation: build-flash .8s ease both; }
-.project-card:hover .system-target:nth-of-type(2) .host-light { animation: build-flash .8s .22s ease both; }
 .throttle-packet, .pulse-packet, .rate-packet { opacity: .85; transition: opacity .3s ease; }
 .throttle-packet circle, .pulse-packet circle, .rate-packet circle { fill: var(--accent); stroke: #f2bf79; stroke-width: 1; filter: drop-shadow(0 0 3px rgba(232,162,74,.45)); }
 .project-card:hover .throttle-packet, .project-card:hover .pulse-packet, .project-card:hover .rate-packet { opacity: 1; }
-.limiter-shell { fill: #1c1b18; stroke: #756956; stroke-width: 1.2; transition: stroke .25s ease, fill .25s ease; }
+.limiter-shell { fill: #1c1b18; stroke: #756956; stroke-width: 1.2; animation: limiter-gate 2.8s ease-in-out infinite; }
 .limiter-bars { stroke: #8d806b; stroke-width: 1.4; stroke-linecap: round; }
-.limiter-token { fill: var(--accent); transform-box: fill-box; transform-origin: center; }
+.limiter-token { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: limiter-token-beat 2.8s ease-in-out infinite; }
 .rate-rejected-path { stroke: #675f52; stroke-width: 1; stroke-dasharray: 3 4; }
 .rate-rejected { fill: #26231e; stroke: #756956; stroke-width: 1; }
+.rate-drop { fill: #d78263; opacity: 0; filter: drop-shadow(0 0 3px rgba(215,130,99,.55)); }
+.rate-packet circle, .pulse-packet circle, .nix-build-packet { opacity: 0; }
+.rate-rejected { animation: rate-rejected-beat 2.8s ease-in-out infinite; }
 .rate-rejected-x { stroke: #a39c90; stroke-width: 1.2; stroke-linecap: round; }
 .project-card:hover .limiter-shell { fill: #272117; stroke: var(--accent-strong); }
-.project-card:hover .limiter-token { animation: token-pulse .8s ease-in-out 3; }
 .pulse-stage { fill: #171614; stroke: #756956; stroke-width: 1.3; transition: stroke .3s ease, fill .3s ease; }
 .stage-center { fill: #756956; }
-.stage-running { stroke: #9b784b; }
-.stage-running-dot { fill: var(--accent); }
-.stage-complete { stroke: #756956; }
-.stage-check { stroke: #a39c90; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.stage-running { stroke: #9b784b; animation: pulse-running-state 2.8s ease-in-out infinite; }
+.stage-running-dot { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: pulse-running-dot 2.8s ease-in-out infinite; }
+.stage-complete { stroke: #756956; animation: pulse-complete-state 2.8s ease-in-out infinite; }
+.stage-check { stroke: #a39c90; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; animation: pulse-check 2.8s ease-in-out infinite; }
 .stage-label { fill: var(--dim); font: 8px var(--mono); letter-spacing: .08em; }
 .project-card:hover .stage-running { fill: #272117; stroke: var(--accent); }
-.project-card:hover .stage-running-dot { animation: token-pulse .8s ease-in-out 2; }
 .project-card:hover .stage-check { stroke: var(--accent-strong); }
-.project-card.is-visible .nixos-mark { animation: nix-flake-turn .9s cubic-bezier(.2,.7,.1,1) both; filter: drop-shadow(0 0 5px rgba(109,155,188,.38)); }
-.project-card.is-visible .system-target:first-of-type .host-light { animation: build-flash .8s ease both; }
-.project-card.is-visible .system-target:nth-of-type(2) .host-light { animation: build-flash .8s .22s ease both; }
-.project-card.is-visible .limiter-shell { fill: #272117; stroke: var(--accent-strong); }
-.project-card.is-visible .limiter-token { animation: token-pulse .8s ease-in-out 3; }
-.project-card.is-visible .stage-running { fill: #272117; stroke: var(--accent); }
-.project-card.is-visible .stage-running-dot { animation: token-pulse .8s ease-in-out 2; }
-.project-card.is-visible .stage-check { stroke: var(--accent-strong); }
 .forge-label { fill: var(--dim); font: 8px var(--mono); letter-spacing: .08em; }
 .repo-outline { fill: #1c1b18; stroke: #756956; stroke-width: 1.2; stroke-linejoin: round; transition: stroke .3s ease, fill .3s ease; }
 .repo-branch { stroke: #8d806b; stroke-width: 1.1; stroke-linecap: round; }
@@ -685,12 +676,18 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .mirror-arrival { fill: none; stroke: var(--accent); stroke-width: 1; opacity: 0; transform-box: fill-box; transform-origin: center; animation: mirror-arrival 2.8s ease-out infinite; }
 .forge-direction { fill: var(--dim); font: 7px var(--mono); letter-spacing: .16em; }
 .forge-repo:nth-of-type(2) .repo-outline { animation: mirror-received 2.8s ease-out infinite; }
-@keyframes build-flash { 0% { opacity: .4; } 45% { opacity: 1; } 100% { opacity: .75; } }
-@keyframes token-pulse { 50% { opacity: .45; transform: scale(.7); } }
-@keyframes nix-flake-turn { from { transform: rotate(0deg); } to { transform: rotate(60deg); } }
 @keyframes cube-drift { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(1.5deg); } }
 @keyframes mirror-arrival { 0%,58% { opacity: 0; transform: scale(.68); } 68% { opacity: .75; transform: scale(.88); } 82%,100% { opacity: 0; transform: scale(1.35); } }
 @keyframes mirror-received { 0%,64%,100% { fill: #1c1b18; stroke: #756956; } 70%,80% { fill: #272117; stroke: var(--accent); } }
+@keyframes limiter-gate { 0%,18%,72%,100% { fill: #1c1b18; stroke: #756956; } 28%,42% { fill: #272117; stroke: var(--accent); } }
+@keyframes limiter-token-beat { 0%,22%,48%,100% { opacity: 1; transform: scale(1); } 32%,40% { opacity: .45; transform: scale(.68); } }
+@keyframes rate-rejected-beat { 0%,94% { fill: #26231e; stroke: #756956; } 98%,100% { fill: #34231e; stroke: #d78263; } }
+@keyframes pulse-running-state { 0%,32%,68%,100% { fill: #171614; stroke: #9b784b; } 42%,58% { fill: #272117; stroke: var(--accent); } }
+@keyframes pulse-running-dot { 0%,34%,66%,100% { opacity: .55; transform: scale(.8); } 44%,56% { opacity: 1; transform: scale(1.25); } }
+@keyframes pulse-complete-state { 0%,82%,100% { stroke: #756956; } 90%,98% { stroke: var(--accent); } }
+@keyframes pulse-check { 0%,84%,100% { stroke: #a39c90; opacity: .6; } 91%,99% { stroke: var(--accent); opacity: 1; } }
+@keyframes nix-arrival { 0%,88%,100% { opacity: .45; } 94%,98% { opacity: 1; } }
+@keyframes nix-drift { 0%,90%,100% { transform: rotate(0); } 95% { transform: rotate(60deg); } }
 @media (prefers-reduced-motion: reduce) {
   .isometric-cube { animation: none; }
   .repo-cube { transition: none; }
@@ -702,6 +699,9 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
   .forge-repo, .repo-outline, .pulse-stage { transition: none; }
   .mirror-packet { display: none; }
   .mirror-arrival, .forge-repo:nth-of-type(2) .repo-outline { animation: none; }
+  .project-art svg animate, .project-art svg animateMotion { display: none; }
+  .rate-packet, .rate-drop, .pulse-packet, .nix-build-packet { display: none; }
+  .limiter-shell, .limiter-token, .rate-rejected, .stage-running, .stage-running-dot, .stage-complete, .stage-check, .host-light, .nixos-mark { animation: none !important; }
   .system-target, .mirror-packet, .throttle-packet, .pulse-packet { translate: none !important; }
   .project-card:hover .project-art svg { transform: none; }
   .project-card { transform: none !important; transition: none; }
