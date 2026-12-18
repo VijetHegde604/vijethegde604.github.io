@@ -1,10 +1,3 @@
-// Add your personal LinkedIn URL and public email here before publishing.
-// Leave a value empty to keep that contact option hidden.
-const profile = {
-  linkedinUrl: "https://www.linkedin.com/in/vijet-hegde/",
-  email: "vijethegde604@gmail.com"
-};
-
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -25,33 +18,53 @@ if (menuButton && navLinks) {
   });
 }
 
-if (profile.linkedinUrl) {
-  const linkedinLink = document.querySelector("#linkedin-link");
-  if (linkedinLink) {
-    linkedinLink.href = profile.linkedinUrl;
-    linkedinLink.hidden = false;
-  }
-}
-
-if (profile.email) {
-  const contactActions = document.querySelector(".contact-actions");
-  if (contactActions) {
-    const emailLink = document.createElement("a");
-    emailLink.className = "button button-quiet";
-    emailLink.href = `mailto:${profile.email}`;
-    emailLink.innerHTML = 'Email me <span aria-hidden="true">↗</span>';
-    contactActions.append(emailLink);
-  }
-}
-
 const year = document.querySelector("#year");
 if (year) year.textContent = String(new Date().getFullYear());
 
+const scrollProgress = document.querySelector("#scroll-progress");
+if (scrollProgress) {
+  let progressFrame = 0;
+  const updateProgress = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+    scrollProgress.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`;
+    progressFrame = 0;
+  };
+  window.addEventListener("scroll", () => {
+    if (!progressFrame) progressFrame = window.requestAnimationFrame(updateProgress);
+  }, { passive: true });
+  updateProgress();
+}
+
 const revealTargets = document.querySelectorAll(
-  ".section-heading, .project-card, .more-work, .experience-entry, .recognition-item, .toolkit-card, .about-copy, .contact-panel"
+  ".section-heading, .project-card, .publication-card, .experience-entry, .recognition-item, .toolkit-card, .about-copy, .contact-panel"
 );
 
-if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+const canTiltCards = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (canTiltCards && !prefersReducedMotion) {
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const bounds = card.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width;
+      const y = (event.clientY - bounds.top) / bounds.height;
+      card.style.setProperty("--tilt-x", `${(0.5 - y) * 3}deg`);
+      card.style.setProperty("--tilt-y", `${(x - 0.5) * 3}deg`);
+      card.style.setProperty("--light-x", `${x * 100}%`);
+      card.style.setProperty("--light-y", `${y * 100}%`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.removeProperty("--tilt-x");
+      card.style.removeProperty("--tilt-y");
+      card.style.removeProperty("--light-x");
+      card.style.removeProperty("--light-y");
+    });
+  });
+}
+
+if ("IntersectionObserver" in window && !prefersReducedMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {

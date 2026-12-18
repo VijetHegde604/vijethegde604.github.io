@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f1e9">
+  <meta name="theme-color" content="#121110">
   <meta name="description" content="Vijet Hegde is a software engineer interested in backend engineering, Go, Python, Linux, and infrastructure." />
   <meta property="og:title" content="Vijet Hegde — Software Engineer" />
   <meta property="og:description" content="Backend engineering, Linux, and infrastructure." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://vijethegde604.github.io/assets/og-card.svg" />
+  <meta property="og:image:type" content="image/svg+xml" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vijet Hegde — Backend systems, Linux, and infrastructure" />
+  <meta name="twitter:card" content="summary_large_image" />
   <title>Vijet Hegde — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,6 +23,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
@@ -27,6 +34,7 @@
       <div class="nav-links" id="nav-links">
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#publication">Publication</a>
         <a href="#stack">Toolkit</a>
         <a href="#about">About</a>
         <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -42,123 +50,124 @@
         <p class="hero-lede">I'm Vijet — a software engineer interested in backend development, Linux, and infrastructure. I like understanding how things work, then building tools that make them more useful and reliable.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="https://github.com/VijetHegde604" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="mailto:vijethegde604@gmail.com">Email me <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="hero-footnote"><span class="tiny-line"></span> Currently building with Go and exploring backend systems.</div>
+        <a class="hero-footnote" href="mailto:vijethegde604@gmail.com"><span class="tiny-line"></span> Open to engineering opportunities · Get in touch</a>
       </div>
-      <aside class="hero-card" aria-label="Engineering interests">
-        <div class="card-topline"><span>ENGINEERING INTERESTS</span><span class="card-index">01 — 04</span></div>
-        <div class="terminal-line"><span class="terminal-prompt">$</span> whoami</div>
-        <div class="identity">vijet<span class="cursor">_</span></div>
-        <div class="identity-caption">software engineer</div>
-        <div class="interest-list">
-          <div><span class="interest-number">01</span><span>Backend systems</span><span class="interest-arrow">↗</span></div>
-          <div><span class="interest-number">02</span><span>Go &amp; Python</span><span class="interest-arrow">↗</span></div>
-          <div><span class="interest-number">03</span><span>Linux &amp; NixOS</span><span class="interest-arrow">↗</span></div>
-          <div><span class="interest-number">04</span><span>Infrastructure</span><span class="interest-arrow">↗</span></div>
-        </div>
-        <div class="card-bottom"><span class="live-indicator"></span> OPEN TO ENGINEERING OPPORTUNITIES</div>
-      </aside>
-      <div class="hero-orbit orbit-one"></div>
-      <div class="hero-orbit orbit-two"></div>
-    </section>
-
-    <section class="ticker" aria-label="Technologies">
-      <div class="ticker-track">
-        <span>GO</span><i>✳</i><span>PYTHON</span><i>✳</i><span>LINUX</span><i>✳</i><span>NIXOS</span><i>✳</i><span>DOCKER</span><i>✳</i><span>POSTGRESQL</span><i>✳</i><span>GO</span><i>✳</i><span>PYTHON</span><i>✳</i><span>LINUX</span><i>✳</i><span>NIXOS</span><i>✳</i><span>DOCKER</span><i>✳</i><span>POSTGRESQL</span><i>✳</i>
+      <div class="hero-illustration" aria-hidden="true">
+        <svg viewBox="0 0 340 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="diagram-line" d="M45 55h85v70h80V55h85M45 245h85v-70h80v70h85M130 90h80m-80 120h80"/>
+          <rect class="diagram-node" x="24" y="34" width="42" height="42" rx="21"/>
+          <rect class="diagram-node" x="264" y="34" width="42" height="42" rx="21"/>
+          <rect class="diagram-node" x="24" y="224" width="42" height="42" rx="21"/>
+          <rect class="diagram-node" x="264" y="224" width="42" height="42" rx="21"/>
+          <g class="cube-float" transform="translate(170 150)">
+            <g class="isometric-cube">
+              <path class="cube-top" d="M0-35 35-17 0 1-35-17Z"/>
+              <path class="cube-left" d="M-35-17 0 1v40l-35-18Z"/>
+              <path class="cube-right" d="M0 1 35-17v40L0 41Z"/>
+            </g>
+          </g>
+          <g class="cube-float cube-small" transform="translate(225 196) scale(.42)">
+            <g class="isometric-cube"><path class="cube-top" d="M0-35 35-17 0 1-35-17Z"/><path class="cube-left" d="M-35-17 0 1v40l-35-18Z"/><path class="cube-right" d="M0 1 35-17v40L0 41Z"/></g>
+          </g>
+          <circle class="diagram-dot" cx="170" cy="151" r="3"/>
+          <path class="diagram-fine" d="M45 150h85m80 0h85M170 55v60m0 70v60"/>
+        </svg>
       </div>
     </section>
 
     <section class="section shell" id="work">
       <div class="section-heading">
-        <div><div class="section-kicker">01 / SELECTED WORK</div><h2>Projects with a purpose.</h2></div>
-        <p>Backend services and infrastructure tools built with Go, Python, and Linux.</p>
+        <div><div class="section-kicker">01 / SELECTED WORK</div><h2>Selected projects.</h2></div>
+        <p>A few backend and systems projects I’ve spent time building.</p>
       </div>
 
       <div class="project-grid">
-        <article class="project-card project-featured">
+        <article class="project-card">
           <div class="project-meta"><span>GO · CONCURRENCY · HTTP</span><span class="project-number">01</span></div>
-          <div class="project-art art-throttle"><div class="rate-window"><span>RATE LIMITING</span><strong>FIXED</strong><div class="rate-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CONCURRENT · PER CLIENT</small></div></div>
+          <div class="project-art art-throttle" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><path class="diagram-line" d="M26 36h76l34 34h84m-194 0h110m-110 34h76l34-34m84 0h92"/><path class="diagram-line" d="M218 42v56"/><circle class="diagram-node" cx="26" cy="36" r="5"/><circle class="diagram-node" cx="26" cy="70" r="5"/><circle class="diagram-node" cx="26" cy="104" r="5"/><circle class="diagram-dot" cx="218" cy="70" r="8"/><circle class="diagram-node" cx="334" cy="70" r="5"/><path class="diagram-accent" d="M260 70h56"/></svg></div>
           <h3>Throttle</h3>
-          <p>A concurrent Go fixed-window rate limiter with HTTP middleware, per-client request tracking, concurrency tests, and graceful shutdown.</p>
+          <p><strong>Need:</strong> limit request bursts per client. <strong>Built:</strong> a concurrent fixed-window limiter with HTTP middleware. <strong>Result:</strong> per-client limits, concurrency tests, and graceful shutdown.</p>
           <div class="tag-row"><span>Go</span><span>net/http</span><span>sync</span><span>Testing</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/throttle" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
         <article class="project-card">
           <div class="project-meta"><span>GO · CLI · SQLITE</span><span class="project-number">02</span></div>
-          <div class="project-art art-pulse"><div class="pulse-visual"><span class="pulse-label">JOB LIFECYCLE</span><div class="pulse-flow"><b>pending</b><i>→</i><b>running</b><i>→</i><b class="pulse-done">completed</b></div><svg viewBox="0 0 300 65" role="img" aria-label="Pulse waveform"><path d="M0 37 H62 L78 37 L89 14 L103 54 L119 26 L132 37 H171 L183 37 L194 8 L209 55 L224 37 H300" /></svg></div></div>
+          <div class="project-art art-pulse" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><path class="diagram-line" d="M25 71h58l14-27 24 56 19-42 15 13h62m0 0 17-31 23 61 20-30h58"/><circle class="diagram-node" cx="83" cy="71" r="5"/><circle class="diagram-dot" cx="217" cy="71" r="7"/><circle class="diagram-node" cx="335" cy="71" r="5"/><path class="diagram-accent" d="M143 71h74"/></svg></div>
           <h3>Pulse</h3>
-          <p>A modular Go CLI job runner that stores jobs in SQLite, streams command output, and tracks execution lifecycle states.</p>
+          <p><strong>Need:</strong> keep track of command-line jobs. <strong>Built:</strong> a Go runner with SQLite storage and streamed output. <strong>Result:</strong> jobs move through recorded lifecycle states.</p>
           <div class="tag-row"><span>Go</span><span>SQLite</span><span>CLI</span><span>os/exec</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/pulse" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta"><span>PYTHON · MONITORING · API</span><span class="project-number">03</span></div>
-          <div class="project-art art-monitor"><div class="monitor-screen"><div class="monitor-header"><span>SYSTEM METRICS</span><span class="monitor-live">JSON API</span></div><div class="metric-grid"><div><small>CPU</small><div class="metric-track"><i style="width:42%"></i></div></div><div><small>MEMORY</small><div class="metric-track"><i style="width:64%"></i></div></div><div><small>DISK</small><div class="metric-track"><i style="width:78%"></i></div></div></div><div class="monitor-endpoint">HTTP <b>METRICS</b></div></div></div>
-          <h3>System Monitor API</h3>
-          <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
-          <div class="tag-row"><span>Python</span><span>JSON</span><span>HTTP</span></div>
-          <a class="project-link" href="https://github.com/VijetHegde604/system-monitor-api" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta"><span>NIX · LINUX · AUTOMATION</span><span class="project-number">04</span></div>
-          <div class="project-art art-nix"><div class="nix-mark">N<span>✳</span></div><div class="nix-caption">DECLARE → REBUILD → REPEAT</div><div class="nix-files"><span>flake.nix</span><span>home-manager</span><span>nixosConfigurations</span></div></div>
+          <div class="project-meta"><span>NIX · LINUX · AUTOMATION</span><span class="project-number">03</span></div>
+          <div class="project-art art-nix" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><rect class="diagram-node" x="67" y="25" width="226" height="28" rx="14"/><rect class="diagram-node" x="85" y="56" width="190" height="28" rx="14"/><rect class="diagram-core" x="105" y="87" width="150" height="28" rx="14"/><path class="diagram-line" d="M180 53v3m0 28v3"/><circle class="diagram-dot" cx="180" cy="101" r="5"/></svg></div>
           <h3>NixOS Configuration</h3>
-          <p>A flake-based NixOS and Home Manager setup for a personal workstation and home server, keeping system configuration reproducible and version-controlled.</p>
+          <p><strong>Need:</strong> keep workstation and server setup consistent. <strong>Built:</strong> a flake-based NixOS configuration with Home Manager. <strong>Result:</strong> system setup stays version-controlled and reproducible.</p>
           <div class="tag-row"><span>NixOS</span><span>Home Manager</span><span>Nix flakes</span><span>Linux</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/nixos-config" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">05</span></div>
-          <div class="project-art art-forge"><div class="forge-node gh-node">GitHub</div><div class="forge-connector"><span></span><i>→</i><span></span></div><div class="forge-node fj-node">Forgejo</div><div class="forge-caption">DISCOVER · CHECK · MIRROR</div></div>
+          <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">04</span></div>
+          <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg"><rect class="diagram-node" x="42" y="39" width="86" height="62" rx="8"/><rect class="diagram-node" x="232" y="39" width="86" height="62" rx="8"/><path class="diagram-line" d="M128 70h104"/><path class="diagram-accent" d="m211 58 14 12-14 12"/><circle class="diagram-dot" cx="85" cy="58" r="5"/><circle class="diagram-dot" cx="275" cy="58" r="5"/><path class="diagram-fine" d="M61 82h48m-6 10h-36m152-10h48m-6 10h-36"/></svg></div>
           <h3>Forgejo Mirror</h3>
-          <p>A Python automation tool that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
+          <p><strong>Need:</strong> mirror GitHub projects to a self-hosted Git service. <strong>Built:</strong> Python automation to find repositories and configure Forgejo pull mirrors. <strong>Result:</strong> repository mirroring is repeatable.</p>
           <div class="tag-row"><span>Python</span><span>GitHub API</span><span>Forgejo</span></div>
           <a class="project-link" href="https://github.com/VijetHegde604/forgejo-mirror" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
-
-        <article class="project-card">
-          <div class="project-meta"><span>EXPO · REACT NATIVE · MOBILE</span><span class="project-number">06</span></div>
-          <div class="project-art art-geogenie"><div class="geo-card"><div class="geo-pin">⌖</div><div><b>Landmark identified</b><small>Image + location context</small></div><span class="geo-check">✓</span></div><div class="geo-grid"></div><div class="geo-coordinates">12.9716° N &nbsp; 77.5946° E</div></div>
-          <h3>GeoGenie</h3>
-          <p>A landmark recognition mobile application built with Expo and React Native.</p>
-          <div class="tag-row"><span>Expo</span><span>React Native</span></div>
-          <a class="project-link" href="https://github.com/VijetHegde604/GeoGenie" target="_blank" rel="noreferrer">View mobile app repository <span>↗</span></a>
-        </article>
       </div>
+    </section>
 
-      <div class="more-work"><div class="section-kicker">MORE PROJECTS</div><div class="more-work-grid">
-        <a href="https://github.com/VijetHegde604/linux-setup-scripts" target="_blank" rel="noreferrer"><span>LINUX · BASH · AUTOMATION</span><strong>Linux Setup Scripts <b aria-hidden="true">↗</b></strong><small>Workstation setup, desktop configuration, shell customization, and system utilities.</small></a>
-        <a href="https://github.com/VijetHegde604/GeoGenie-backend" target="_blank" rel="noreferrer"><span>FASTAPI · FAISS · COMPUTER VISION</span><strong>GeoGenie Backend <b aria-hidden="true">↗</b></strong><small>Landmark recognition with image embeddings, FAISS search, and GPS metadata.</small></a>
-      </div></div>
+    <section class="publication-section section shell" id="publication">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / PUBLICATION · INSPIRE 2025</div><h2>Published research.</h2></div>
+        <a class="publication-link" href="https://ieeexplore.ieee.org/document/11300486" target="_blank" rel="noreferrer">Read on IEEE Xplore <span aria-hidden="true">↗</span></a>
+      </div>
+      <article class="publication-card">
+        <div class="publication-date">DECEMBER 2025</div>
+        <div>
+          <h3>ML-Powered Platform for Real-Time Historical Site Identification and Narrative Generation using Deep Learning</h3>
+          <p>A team project exploring landmark recognition with YOLOv8, DINOv2, and location context, then generating short historical narratives for visitors.</p>
+          <div class="publication-authors">With Shravani G. Kamath, Pallavi K. V., Suchit Karnam, and Yashwanth S.</div>
+        </div>
+      </article>
     </section>
 
     <section class="experience-band" id="experience">
       <div class="section shell experience-layout">
-        <div><div class="section-kicker">02 / EXPERIENCE</div><h2>Engineering experience.</h2><p class="experience-intro">Internship experience alongside independent software and systems projects.</p></div>
-        <div class="experience-entry"><div class="experience-date">INTERNSHIP</div><div class="experience-title-row"><h3>Full Stack Engineering Intern</h3><span class="experience-status">INTERN</span></div><div class="experience-company">Dscape.AI</div></div>
+        <div><div class="section-kicker">03 / EXPERIENCE</div><h2>Engineering experience.</h2></div>
+        <div class="experience-entry">
+          <div class="experience-date">DEC 2025 — APR 2026</div>
+          <div class="experience-title-row"><h3>Full Stack Engineering Intern</h3></div>
+          <div class="experience-company">Dscape.AI</div>
+          <ul class="experience-points">
+            <li>Developed and maintained REST APIs with FastAPI and Django REST Framework.</li>
+            <li>Worked with PostgreSQL, including database debugging and query optimization.</li>
+            <li>Investigated issues in existing services and legacy code, and contributed to feature development and backend maintenance.</li>
+            <li>Used Docker and Git in development and deployment workflows; collaborated in an Agile team.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="recognition-section">
+    <section class="recognition-section section">
       <div class="shell recognition-layout">
-        <div><div class="section-kicker">EDUCATION &amp; RECOGNITION</div><h2>Education and recognition.</h2></div>
+        <div><div class="section-kicker">04 / EDUCATION &amp; RECOGNITION</div><h2>Education and recognition.</h2></div>
         <div class="recognition-items">
           <div class="recognition-item"><span>EDUCATION</span><strong>B.E. in Computer Science and Engineering</strong><small>AMC Engineering College</small></div>
-          <a class="recognition-item" href="https://ieeexplore.ieee.org/document/11300486" target="_blank" rel="noreferrer"><span>DECEMBER 2025</span><strong>IEEE publication <b aria-hidden="true">↗</b></strong></a>
           <div class="recognition-item"><span>2025</span><strong>Intellecthon — Best Innovative Idea</strong></div>
-          <a class="recognition-item" href="https://www.udemy.com/certificate/UC-2019203f-b449-4ed4-a51e-812ee12e7e46/" target="_blank" rel="noreferrer"><span>CERTIFICATION</span><strong>Udemy certificate <b aria-hidden="true">↗</b></strong></a>
+          <a class="recognition-item" href="https://www.udemy.com/certificate/UC-2019203f-b449-4ed4-a51e-812ee12e7e46/" target="_blank" rel="noreferrer"><span>UDEMY · MAR 2025</span><strong>Full Stack Web Development <b aria-hidden="true">↗</b></strong></a>
         </div>
       </div>
     </section>
 
     <section class="section shell" id="stack">
       <div class="section-heading">
-        <div><div class="section-kicker">03 / TOOLKIT</div><h2>Tools I work with.</h2></div>
+        <div><div class="section-kicker">05 / TOOLKIT</div><h2>Tools I work with.</h2></div>
         <p>A practical toolkit across application development, Linux systems, and infrastructure.</p>
       </div>
       <div class="toolkit-grid">
@@ -171,19 +180,20 @@
 
     <section class="about-section" id="about">
       <div class="section shell about-layout">
-        <div><div class="section-kicker">04 / A LITTLE ABOUT ME</div><h2>Curious about what<br>happens <span class="accent-text">under the hood.</span></h2></div>
+        <div><div class="section-kicker">06 / A LITTLE ABOUT ME</div><h2>Curious about what<br>happens <span class="accent-text">under the hood.</span></h2></div>
         <div class="about-copy"><p>I learn best by building. That means writing small tools, reading documentation, testing ideas, and gradually making systems more robust.</p><p>Outside application code, I enjoy working with Linux, declarative configuration, and self-hosted infrastructure. I'm especially interested in the connection between backend software and the systems it runs on.</p><div class="about-note"><span class="note-mark">↳</span><span>Less chasing buzzwords. More understanding how the pieces fit together.</span></div></div>
       </div>
     </section>
 
     <section class="contact-section shell" id="contact">
       <div class="contact-panel">
-        <div class="section-kicker">05 / CONTACT</div>
-        <h2>Let's build something<br><span class="accent-text">useful.</span></h2>
+        <div class="section-kicker">07 / CONTACT</div>
+        <h2>Get in touch.</h2>
         <p>Interested in backend engineering, infrastructure, or a practical engineering problem? I'd be glad to connect.</p>
         <div class="contact-actions">
-          <a class="button button-primary" href="https://github.com/VijetHegde604" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet" href="https://www.linkedin.com/in/vijet-hegde/" id="linkedin-link" target="_blank" rel="noreferrer" hidden>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="mailto:vijethegde604@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/vijet-hegde/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://github.com/VijetHegde604" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">VH</span><span>vijet<span class="brand-dot">.</span></span></a><span>Designed &amp; built with HTML, CSS, and JavaScript.</span><a href="#top">Back to top ↑</a><span class="footer-year">© <span id="year">2026</span> Vijet Hegde</span></footer>
