@@ -542,7 +542,7 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .diagram-dot { fill: #d59a50; }
 .diagram-accent { stroke: #c39151; stroke-width: 1.5; stroke-linecap: round; }
 .project-grid .project-card { padding-top: 20px; }
-.project-art, .project-grid .project-art { display: grid; place-items: center; height: 124px; min-height: 124px; margin: 18px 0 22px; overflow: hidden; border: 0; border-top: 1px solid rgba(48,45,40,.75); border-bottom: 1px solid rgba(48,45,40,.75); border-radius: 0; background: transparent; }
+.project-art, .project-grid .project-art { display: grid; place-items: center; height: 140px; min-height: 140px; margin: 18px 0 22px; overflow: hidden; border: 0; border-top: 1px solid rgba(48,45,40,.75); border-bottom: 1px solid rgba(48,45,40,.75); border-radius: 0; background: transparent; }
 .project-art svg { display: block; width: min(100%, 390px); height: 100%; overflow: visible; }
 .project-card h3 { margin-bottom: 12px; }
 .project-card p { margin-bottom: 18px; }
@@ -551,7 +551,7 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 }
 @media (max-width: 680px) {
   .hero-illustration { display: none; }
-  .project-art, .project-grid .project-art { height: 100px; min-height: 100px; margin-block: 15px 19px; }
+  .project-art, .project-grid .project-art { height: 120px; min-height: 120px; margin-block: 15px 19px; }
   .project-grid .project-card { padding: 18px; }
 }
 
@@ -651,7 +651,6 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .limiter-token { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: limiter-token-beat 2.8s ease-in-out infinite; }
 .rate-rejected-path { stroke: #675f52; stroke-width: 1; stroke-dasharray: 3 4; }
 .rate-rejected { fill: #26231e; stroke: #756956; stroke-width: 1; }
-.rate-drop { fill: #d78263; opacity: 0; filter: drop-shadow(0 0 3px rgba(215,130,99,.55)); }
 .rate-packet circle, .pulse-packet circle, .nix-build-packet { opacity: 0; }
 .rate-rejected { animation: rate-rejected-beat 2.8s ease-in-out infinite; }
 .rate-rejected-x { stroke: #a39c90; stroke-width: 1.2; stroke-linecap: round; }
@@ -666,19 +665,19 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
 .project-card:hover .stage-running { fill: #272117; stroke: var(--accent); }
 .project-card:hover .stage-check { stroke: var(--accent-strong); }
 .forge-label { fill: var(--dim); font: 8px var(--mono); letter-spacing: .08em; }
-.repo-outline { fill: #1c1b18; stroke: #756956; stroke-width: 1.2; stroke-linejoin: round; transition: stroke .3s ease, fill .3s ease; }
-.repo-branch { stroke: #8d806b; stroke-width: 1.1; stroke-linecap: round; }
-.repo-node { fill: #c69a5e; }
+.repo-outline { fill: var(--panel); stroke: var(--muted); stroke-width: 1.2; stroke-linejoin: round; transition: stroke .3s ease, fill .3s ease; }
+.repo-branch { stroke: var(--accent-strong); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+.repo-node { fill: var(--accent); }
 .forge-repo { transform-box: fill-box; transform-origin: center; transition: translate .45s cubic-bezier(.2,.7,.1,1); }
 .project-card:hover .forge-repo:first-of-type, .project-card:hover .forge-repo:nth-of-type(2) { translate: 0 -2px; }
-.project-card:hover .repo-outline { fill: #272117; stroke: var(--accent-strong); }
+.project-card:hover .repo-outline { fill: var(--bg-soft); stroke: var(--accent-strong); }
 .mirror-packet { fill: var(--accent); filter: drop-shadow(0 0 4px rgba(232,162,74,.6)); }
 .mirror-arrival { fill: none; stroke: var(--accent); stroke-width: 1; opacity: 0; transform-box: fill-box; transform-origin: center; animation: mirror-arrival 2.8s ease-out infinite; }
 .forge-direction { fill: var(--dim); font: 7px var(--mono); letter-spacing: .16em; }
 .forge-repo:nth-of-type(2) .repo-outline { animation: mirror-received 2.8s ease-out infinite; }
 @keyframes cube-drift { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(1.5deg); } }
 @keyframes mirror-arrival { 0%,58% { opacity: 0; transform: scale(.68); } 68% { opacity: .75; transform: scale(.88); } 82%,100% { opacity: 0; transform: scale(1.35); } }
-@keyframes mirror-received { 0%,64%,100% { fill: #1c1b18; stroke: #756956; } 70%,80% { fill: #272117; stroke: var(--accent); } }
+@keyframes mirror-received { 0%,64%,100% { fill: var(--panel); stroke: var(--muted); } 70%,80% { fill: var(--bg-soft); stroke: var(--accent); } }
 @keyframes limiter-gate { 0%,18%,72%,100% { fill: #1c1b18; stroke: #756956; } 28%,42% { fill: #272117; stroke: var(--accent); } }
 @keyframes limiter-token-beat { 0%,22%,48%,100% { opacity: 1; transform: scale(1); } 32%,40% { opacity: .45; transform: scale(.68); } }
 @keyframes rate-rejected-beat { 0%,94% { fill: #26231e; stroke: #756956; } 98%,100% { fill: #34231e; stroke: #d78263; } }
@@ -700,7 +699,7 @@ a.recognition-item:hover { border-color: rgba(232,162,74,.48); background: #201e
   .mirror-packet { display: none; }
   .mirror-arrival, .forge-repo:nth-of-type(2) .repo-outline { animation: none; }
   .project-art svg animate, .project-art svg animateMotion { display: none; }
-  .rate-packet, .rate-drop, .pulse-packet, .nix-build-packet { display: none; }
+  .rate-packet, .pulse-packet, .nix-build-packet { display: none; }
   .limiter-shell, .limiter-token, .rate-rejected, .stage-running, .stage-running-dot, .stage-complete, .stage-check, .host-light, .nixos-mark { animation: none !important; }
   .system-target, .mirror-packet, .throttle-packet, .pulse-packet { translate: none !important; }
   .project-card:hover .project-art svg { transform: none; }

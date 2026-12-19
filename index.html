@@ -88,17 +88,16 @@
       <div class="project-grid">
         <article class="project-card">
           <div class="project-meta"><span>GO · CONCURRENCY · HTTP</span><span class="project-number">01</span></div>
-          <div class="project-art art-throttle" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="project-art art-throttle" aria-hidden="true"><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path class="diagram-line" d="M26 38h60l40 32h19M26 70h119M26 102h60l40-32h19M195 70h139"/>
             <circle class="diagram-node" cx="26" cy="38" r="5"/><circle class="diagram-node" cx="26" cy="70" r="5"/><circle class="diagram-node" cx="26" cy="102" r="5"/>
             <rect class="limiter-shell" x="145" y="48" width="50" height="44" rx="12"/>
             <path class="limiter-bars" d="M160 59v22m20-22v22"/><circle class="limiter-token" cx="170" cy="70" r="3.5"/>
             <path class="diagram-accent" d="M260 70h56"/><circle class="diagram-node" cx="334" cy="70" r="5"/>
-            <path class="rate-rejected-path" d="M170 92v19h27"/><circle class="rate-rejected" cx="202" cy="111" r="4"/><path class="rate-rejected-x" d="m200 109 4 4m0-4-4 4"/>
-            <g class="rate-packet"><circle cx="26" cy="38" r="4"><animateMotion path="M0 0 H60 L100 32 H119 H169 H308" dur="2.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.78;.88;1" dur="2.8s" begin="0s" repeatCount="indefinite"/></circle></g>
-            <g class="rate-packet"><circle cx="26" cy="70" r="4"><animateMotion path="M0 0 H119 H169 H308" dur="2.8s" begin=".35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.78;.88;1" dur="2.8s" begin=".35s" repeatCount="indefinite"/></circle></g>
-            <g class="rate-packet"><circle cx="26" cy="102" r="4"><animateMotion path="M0 0 H60 L100 -32 H119 H169 H308" dur="2.8s" begin=".7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.78;.88;1" dur="2.8s" begin=".7s" repeatCount="indefinite"/></circle></g>
-            <circle class="rate-drop" cx="170" cy="70" r="3"><animateMotion path="M0 0v22l32 19" keyPoints="0;0;1;1" keyTimes="0;.52;.68;1" calcMode="linear" dur="2.8s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.54;.7;.76;1" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></circle>
+            <path class="rate-rejected-path" d="M170 92v19h32"/><circle class="rate-rejected" cx="202" cy="111" r="4"/><path class="rate-rejected-x" d="m200 109 4 4m0-4-4 4"/>
+            <g class="rate-packet"><circle cx="26" cy="38" r="4"><animateMotion path="M0 0 H60 L100 32 H119 H169 H308" dur="2.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.94;.99;1" dur="2.8s" begin="0s" repeatCount="indefinite"/></circle></g>
+            <g class="rate-packet"><circle cx="26" cy="70" r="4"><animateMotion path="M0 0 H119 H169 H308" dur="2.8s" begin=".35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.94;.99;1" dur="2.8s" begin=".35s" repeatCount="indefinite"/></circle></g>
+            <g class="rate-packet"><circle cx="26" cy="102" r="4"><animateMotion path="M0 0 H60 L100 -32 H119 H144 V-10 V9 H176" keyPoints="0;1;1" keyTimes="0;.9;1" calcMode="linear" dur="2.8s" begin=".7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.96;.99;1" dur="2.8s" begin=".7s" repeatCount="indefinite"/></circle></g>
           </svg></div>
           <h3>Throttle</h3>
           <p><strong>Need:</strong> limit request bursts per client. <strong>Built:</strong> a concurrent fixed-window limiter with HTTP middleware. <strong>Result:</strong> per-client limits, concurrency tests, and graceful shutdown.</p>
@@ -133,11 +132,11 @@
 
         <article class="project-card">
           <div class="project-meta"><span>PYTHON · AUTOMATION · SELF-HOSTING</span><span class="project-number">04</span></div>
-          <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="project-art art-forge" aria-hidden="true"><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
             <text class="forge-label" x="79" y="25" text-anchor="middle">GITHUB · SOURCE</text><text class="forge-label" x="281" y="25" text-anchor="middle">FORGEJO · MIRROR</text>
             <path class="diagram-line" d="M49 67h58m0 0h45m57 0h44m0 0h58"/><path class="diagram-accent" d="m243 59 9 8-9 8"/>
-            <g class="forge-repo" transform="translate(79 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
-            <g class="forge-repo" transform="translate(281 67)"><path class="repo-outline" d="M-24-20h17l6 7h16v27h-39z"/><path class="repo-branch" d="M-7-7v14m0-9 8-5m-8 10 8 5"/><circle class="repo-node" cx="-7" cy="-7" r="2.5"/><circle class="repo-node" cx="-7" cy="7" r="2.5"/><circle class="repo-node" cx="1" cy="-12" r="2.5"/></g>
+            <g class="forge-repo" transform="translate(79 67)"><path class="repo-outline" d="M-24-10v-7q0-4 4-4h11l7 7h22q4 0 4 4v27q0 4-4 4h-40q-4 0-4-4v-27z"/><path class="repo-branch" d="M-6-4v16m0-10c0-4 12-3 12-8v-2"/><circle class="repo-node" cx="-6" cy="-4" r="2"/><circle class="repo-node" cx="-6" cy="2" r="2"/><circle class="repo-node" cx="-6" cy="12" r="2"/><circle class="repo-node" cx="6" cy="-8" r="2"/></g>
+            <g class="forge-repo" transform="translate(281 67)"><path class="repo-outline" d="M-24-10v-7q0-4 4-4h11l7 7h22q4 0 4 4v27q0 4-4 4h-40q-4 0-4-4v-27z"/><path class="repo-branch" d="M-6-4v16m0-10c0-4 12-3 12-8v-2"/><circle class="repo-node" cx="-6" cy="-4" r="2"/><circle class="repo-node" cx="-6" cy="2" r="2"/><circle class="repo-node" cx="-6" cy="12" r="2"/><circle class="repo-node" cx="6" cy="-8" r="2"/></g>
             <circle class="mirror-arrival" cx="281" cy="67" r="26"/>
             <circle class="mirror-packet" cx="107" cy="67" r="4"><animate attributeName="cx" values="107;107;257;257;107" keyTimes="0;.08;.68;.84;1" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.68;.84;1" dur="2.8s" repeatCount="indefinite"/></circle>
             <text class="forge-direction" x="180" y="116" text-anchor="middle">ONE-WAY PULL MIRROR</text>
